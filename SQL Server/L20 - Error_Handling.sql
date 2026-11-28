@@ -56,7 +56,7 @@ BEGIN TRY
     BEGIN
         -- THROW syntax: THROW error_number, 'message', state
         -- Custom error numbers must be between 50000 and 2147483647
-        ;THROW 50001, 'Invalid quantity: Order quantity cannot be negative.', 1;
+        THROW 50001, 'Invalid quantity: Order quantity cannot be negative.', 1;
     END
 
     PRINT 'Order processed successfully.';
