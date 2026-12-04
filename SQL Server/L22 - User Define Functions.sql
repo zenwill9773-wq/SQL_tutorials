@@ -88,7 +88,7 @@ RETURNS @ReportTable TABLE (
     EmployeeID INT,
     FullName VARCHAR(50),
     Department VARCHAR(50),
-    CompensationTier VARCHAR(20)
+    CompensationTier VARCHAR(30)
 )
 AS
 BEGIN
