@@ -53,7 +53,7 @@ WHERE Category = 'Electronics' AND Price < 500.00;
 GO
 
 -- OR: At least one condition must be true
-SELECT ProductName, Category, Price
+SELECT ProductName, Category, Price, Stock
 FROM Products
 WHERE Category = 'Furniture' OR Stock > 100;
 GO
